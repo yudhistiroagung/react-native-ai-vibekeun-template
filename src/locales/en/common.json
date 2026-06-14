@@ -1,0 +1,9 @@
+{
+  "welcome": "Welcome to Vibekeun App",
+  "loading": "Loading...",
+  "error": "Something went wrong",
+  "retry": "Retry",
+  "empty": "No data found",
+  "home": "Home",
+  "profile": "Profile"
+}
